@@ -1,0 +1,603 @@
+:root {
+  --green-900: #183a1a;
+  --green-600: #19361d;
+  --cream: #f6efdf;
+  --muted: #e5e7eb;
+  --ink: #0f1a12;
+  --radius: 10px;
+  --brown-dark: #2e231c; 
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("/Fundo projeto (1).png") no-repeat center center fixed;
+  background-size: cover;
+  font-family: system-ui, sans-serif;
+}
+
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 240px;
+  margin-bottom: 35px;
+}
+
+.login-card {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 40px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.icon-lock {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: var(--green-900);
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--green-600);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-card button:hover {
+  background: var(--green-900);
+}
+
+.forgot {
+  display: block;
+  margin-top: 18px;
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--green-900);
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+.sidebar-vertical {
+  width: 240px;
+  height: 100vh;
+  background: var(--green-600);
+  color: white;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.sidebar-logo {
+  width: 140px;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+.sidebar-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.sidebar-menu li {
+  margin: 10px 0;
+}
+
+.sidebar-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.sidebar-button {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sidebar-button.perfil {
+  background: #163d21;
+}
+
+.sidebar-button.logout {
+  background: #555;
+}
+
+.sidebar-button:hover {
+  opacity: 0.85;
+}
+
+.sidebar-vertical .sidebar-logo {
+  width: 210px;
+  margin: 0 auto 30px auto;
+}
+
+.sidebar-vertical::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 4px;
+  background: var(--brown-dark);
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+
+.sidebar-vertical::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 4px;
+  background: var(--brown-dark);
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+
+.sidebar-item-card {
+  background-color: var(--cream);
+  border-radius: var(--radius);
+  margin: 10px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out; 
+}
+
+.sidebar-item-card a {
+  color: var(--brown-dark) !important; 
+  text-align: center;
+  padding: 12px;
+}
+
+.sidebar-item-card:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 
+              0 2px 5px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  background-color: var(--cream); 
+}
+
+.pagina-conteudo {
+  margin-left: 240px; 
+  width: calc(100% - 240px); 
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: flex-start;
+}
+
+.welcome-bubble {
+  background-color: rgba(255, 255, 255, 1);
+  color: var(--ink);
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+.welcome-bubble h4 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.welcome-bubble p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.user-info {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  padding-top: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.user-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--cream);
+  margin: 0 auto 10px auto;
+  overflow: hidden;
+}
+
+.user-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--cream); 
+  margin: 0;
+  line-height: 1.2;
+}
+
+.user-role {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8); 
+  margin: 0;
+}
+
+.view-profile-button {
+  display: block;
+  text-align: center;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  background: var(--green-900);
+  color: var(--cream);
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.view-profile-button:hover {
+  background: #0f2a11;
+}
+
+.logout-wrapper {
+    position: absolute;
+    top: 15px; 
+    right: 15px; 
+    z-index: 100;
+}
+
+.logout-wrapper .btn-secondary {
+    background-color: #555;
+    border-color: #555;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.logout-wrapper .btn-secondary:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.main-card-wrapper {
+    margin-top: 50px; 
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    padding: 20px; 
+    border-radius: var(--radius);
+    background: var(--cream);
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-title {
+    color: var(--green-900);
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    padding-left: 10px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1)
+}
+
+.content-card {
+    background: #fdfdfd; 
+    border-radius: var(--radius);
+    padding: 20px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.inner-card {
+    background: #fff; 
+    border-radius: var(--radius);
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Sombra mais leve */
+    height: 100%;
+}
+
+.card-title-header {
+    color: var(--green-900);
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--muted);
+    padding-bottom: 10px;
+}
+
+
+.custom-table {
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.custom-table th {
+    background-color: var(--green-600);
+    color: white;
+    font-weight: bold;
+}
+
+.custom-table td {
+    color: var(--ink);
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 15px;
+    flex-wrap: nowrap;
+}
+
+.info-row strong {
+    color: var(--green-900);
+    font-weight: bold;
+}
+
+.info-row .label {
+    font-weight: bold;
+    color: var(--green-900);
+    margin-right: 5px;
+}
+
+.info-item {
+    white-space: nowrap;
+}
+
+.custom-label {
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 5px;
+}
+
+.custom-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--muted);
+    font-size: 16px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.2s;
+}
+
+.custom-input:focus {
+    border-color: var(--green-600);
+    outline: none;
+}
+
+.custom-button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--green-600);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.custom-button:hover {
+    background: var(--green-900);
+}
+
+.secondary-button {
+    background: var(--muted);
+    color: var(--ink);
+    border: 1px solid #ccc;
+}
+
+.secondary-button:hover {
+    background: #d0d0d0;
+    color: var(--ink);
+}
+
+.custom-select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--muted);
+    font-size: 16px;
+    background-color: white;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none; 
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path fill="%23183a1a" d="M7.247 11.14 2.451 5.612A.5.5 0 0 1 2.8 5h10.4a.5.5 0 0 1 .353.612l-4.796 5.528a.5.5 0 0 1-.707 0z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+.custom-select:focus {
+    border-color: var(--green-600);
+    outline: none;
+}
+
+.custom-input-qty {
+    padding: 6px;
+    text-align: center;
+}
+
+.total-box {
+    border: 2px solid var(--green-600);
+    border-radius: var(--radius);
+    background: #f0f8f0;
+}
+
+.total-box .custom-input {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--green-900);
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+/* Correção para botões pequenos (usados na tabela) */
+.btn.btn-sm.custom-button,
+.btn.btn-sm.secondary-button {
+    padding: 6px 12px; /* Padding menor */
+    font-size: 13px; /* Fonte menor */
+    border-radius: 6px; /* Borda um pouco menor */
+    height: auto; /* Garante que a altura não seja fixada por outras regras */
+}
+
+/* Garante que a cor personalizada não seja sobrescrita por .btn-secondary do Bootstrap na tabela */
+.secondary-button {
+    /* Mantenha as definições originais */
+    background: var(--muted);
+    color: var(--ink);
+    border: 1px solid #ccc;
+    /* ... outras propriedades ... */
+}
+
+/* ... [todo o seu CSS existente aqui] ... */
+
+/* --- Responsividade --- */
+
+/* Layout e Componentes em Telas Médias (max-width: 992px) */
+@media (max-width: 992px) {
+  
+  /* 1. Oculta a barra lateral */
+  .sidebar-vertical {
+    display: none; 
+  }
+  
+  /* 2. Conteúdo principal ocupa 100% da largura, sem margem */
+  .pagina-conteudo {
+    margin-left: 0; 
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box; 
+    align-items: stretch; /* Alinha o conteúdo ao topo e permite que ele se estique */
+    min-height: auto; /* Remove a altura mínima forçada para melhor adaptação */
+  }
+
+  /* O body deve ter a altura mínima ajustada para o conteúdo */
+  body {
+    min-height: 100vh;
+    height: auto;
+    display: block; /* Remove o display: flex para que o body flua normalmente */
+    padding-top: 50px; /* Espaço para uma futura nav-bar responsiva, se for adicionada */
+    align-items: flex-start;
+  }
+
+  /* 3. Ajustes no Card Principal */
+  .main-card-wrapper {
+    margin-top: 30px;
+    margin-bottom: 30px; /* Adiciona margem na parte inferior */
+    padding: 15px;
+  }
+  
+  /* 4. Título da página */
+  .page-title {
+    font-size: 28px; 
+    margin-bottom: 20px;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  /* 5. Ajuste de inputs e botões (ajustes gerais de tamanho) */
+  .custom-input, .custom-select, .custom-button, .login-card input, .login-card button {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  /* 6. Login Card */
+  .login-card {
+    width: 300px; 
+    padding: 25px 30px;
+  }
+
+  .logo {
+    width: 200px; /* Diminui um pouco o logo na tela de login */
+    margin-bottom: 25px;
+  }
+
+  .logout-wrapper {
+    position: static; /* Move o botão de logout para o fluxo normal se não houver nav-bar superior */
+    text-align: right;
+    margin-bottom: 15px;
+  }
+}
+
+/* Telas de Celular Específicas (max-width: 600px) */
+@media (max-width: 600px) {
+  
+  /* Linha de Informações empilha */
+  .info-row {
+    flex-direction: column;
+    gap: 10px; 
+  }
+
+  /* Permite que o texto dentro dos itens de informação quebre */
+  .info-item {
+    white-space: normal;
+  }
+
+  /* Oculta os elementos da tela de login para economizar espaço */
+  .icon-lock {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .login-card {
+    width: 90%; /* Ocupa a maior parte da tela */
+    max-width: 300px;
+  }
+}
